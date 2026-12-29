@@ -1,0 +1,1315 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Egyptian in Hebrew — أرشيف ترجمة الطرب الكلاسيكي</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Amiri & Cairo (Arabic) + Frank Ruhl Libre & Heebo (Hebrew) + Cormorant Garamond & Playfair Display (English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0a0a0c',
+                        charcoal: '#121216',
+                        surface: '#18181d',
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#f3d27a',
+                            dark: '#9f7d1c',
+                            muted: '#8c7233'
+                        },
+                        ivory: '#f5f0e6',
+                        muted: '#a39b8e'
+                    },
+                    fontFamily: {
+                        amiri: ['"Amiri"', 'serif'],
+                        cairo: ['"Cairo"', 'sans-serif'],
+                        hebrew: ['"Frank Ruhl Libre"', '"Heebo"', 'serif'],
+                        hebrewSans: ['"Heebo"', 'sans-serif'],
+                        display: ['"Playfair Display"', '"Cormorant Garamond"', 'serif'],
+                        serifEn: ['"Cormorant Garamond"', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0a0a0c;
+            color: #f5f0e6;
+            font-family: 'Cairo', sans-serif;
+            background-image:
+                radial-gradient(circle at 15% 18%, rgba(212, 175, 55, 0.05) 0%, transparent 45%),
+                radial-gradient(circle at 85% 82%, rgba(243, 210, 122, 0.035) 0%, transparent 45%);
+            background-attachment: fixed;
+        }
+
+        /* Subtle Antique Gold Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #332c20;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d4af37;
+        }
+
+        /* Ornamental Divider */
+        .ornament-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+        .ornament-line::before,
+        .ornament-line::after {
+            content: '';
+            height: 1px;
+            flex: 1;
+            max-width: 160px;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+        }
+
+        /* Artist Card Hover Glow */
+        .artist-card {
+            background: linear-gradient(155deg, #16161b 0%, #0e0e12 100%);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+            overflow: hidden;
+        }
+        .artist-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(243, 210, 122, 0.7);
+            box-shadow: 0 14px 36px -10px rgba(212, 175, 55, 0.16), 0 0 0 1px rgba(212, 175, 55, 0.12);
+        }
+
+        /* Archival Sepia Portrait Filter */
+        .artist-portrait {
+            filter: sepia(18%) contrast(1.06);
+            transition: transform 0.65s cubic-bezier(0.25, 0.8, 0.25, 1), filter 0.5s ease;
+        }
+        .artist-card:hover .artist-portrait {
+            transform: scale(1.07);
+            filter: sepia(6%) contrast(1.08) brightness(1.04);
+        }
+
+        /* Vinyl Ring Monogram Fallback */
+        .vinyl-ring {
+            background: radial-gradient(circle, #1e1a14 0%, #111115 65%, #0a0a0c 100%);
+            box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.38), inset 0 0 14px rgba(0, 0, 0, 0.85);
+            transition: transform 0.6s ease, box-shadow 0.3s ease;
+        }
+        .artist-card:hover .vinyl-ring {
+            transform: rotate(10deg) scale(1.05);
+            box-shadow: inset 0 0 0 1px rgba(243, 210, 122, 0.75), 0 0 22px rgba(212, 175, 55, 0.14);
+        }
+
+        .hebrew-text {
+            font-family: 'Frank Ruhl Libre', 'Heebo', serif;
+            direction: rtl;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-gold/30 selection:text-ivory">
+
+    <!-- 1. Sticky Classical Header -->
+    <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-gold/15">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Brand Logo -->
+            <a href="#hero" onclick="showMainView()" class="flex items-center gap-3 group shrink-0">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full border border-gold/55 flex items-center justify-center bg-charcoal group-hover:border-gold-light transition shadow-inner">
+                    <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="9"/>
+                        <circle cx="12" cy="12" r="2.5"/>
+                        <path d="M12 3v2M12 19v2M3 12h2M19 12h2" stroke-opacity="0.45"/>
+                    </svg>
+                </div>
+                <div class="leading-tight">
+                    <div class="font-display text-lg sm:text-2xl font-bold text-ivory tracking-wide" dir="ltr">
+                        Egyptian <span class="text-gold italic font-normal">in</span> Hebrew
+                    </div>
+                    <p class="text-[10px] sm:text-[11px] text-muted tracking-wider">أرشيف ترجمة الطرب الكلاسيكي</p>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-7 text-sm text-muted">
+                <a href="#hero" onclick="showMainView()" class="hover:text-gold-light transition">عن المشروع</a>
+                <a href="#artists" onclick="showMainView()" class="hover:text-gold-light transition">الفنانون</a>
+                <a href="#methodology" class="hover:text-gold-light transition">منهجية الترجمة</a>
+                <button type="button" onclick="openAddSongModal()" class="px-4 py-1.5 rounded-full border border-gold/50 text-gold hover:bg-gold hover:text-obsidian transition text-xs font-semibold">
+                    + إضافة أغنية
+                </button>
+            </nav>
+
+            <!-- Mobile Add Button -->
+            <button type="button" onclick="openAddSongModal()" class="md:hidden px-3.5 py-1.5 rounded-full border border-gold/50 text-gold hover:bg-gold hover:text-obsidian transition text-xs font-semibold shrink-0">
+                + إضافة أغنية
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+
+        <!-- HOME VIEW -->
+        <div id="home-view" class="fade-in">
+
+            <!-- 2. Hero & Side-by-Side Manifesto -->
+            <section id="hero" class="relative py-14 sm:py-22 px-4 sm:px-6 lg:px-8 overflow-hidden">
+                <div class="max-w-5xl mx-auto relative z-10">
+
+                    <!-- Top Side Tagline -->
+                    <div class="mb-10 sm:mb-12 text-right border-r-2 border-gold pr-4 sm:pr-6 max-w-2xl">
+                        <p class="font-amiri text-xl sm:text-2xl md:text-3xl font-bold text-gold-light leading-snug">
+                            الفن لا يعرف حدودًا والأغنية لا تملك جواز سفر
+                        </p>
+                        <p class="hebrew-text text-base sm:text-lg md:text-xl text-ivory/80 mt-2 leading-snug">
+                            אמנות אינה יודעת גבולות, ולשיר אין דרכון
+                        </p>
+                    </div>
+
+                    <!-- Two-Column Side-by-Side Manifesto -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start mb-12">
+                        <!-- Right Column: Arabic (RTL) -->
+                        <div class="text-right">
+                            <div class="inline-block px-4 py-1 rounded-full border border-gold/30 bg-charcoal/80 text-gold text-xs sm:text-sm mb-5 tracking-wide">
+                                عن المشروع
+                            </div>
+                            <p class="font-amiri text-xl sm:text-2xl text-ivory/90 leading-[1.95]">
+                                إن الفن هو اللغة الوحيدة التي لا تحتاج إلى جواز سفر، فهو يولد في مكانٍ ما من العالم، ثم يرحل إلى قلوبٍ لم ترَ ذلك المكان قط، فيسكنها كأنه وُلد فيها. لا تعرف الأغنية حدودًا، ولا تعترف اللوحة بجنسية، ولا يسأل اللحن عن لغة من يسمعه قبل أن يلمس روحه. فحين يعجز الكلام عن عبور المسافات بين البشر، يعبر الفن، حاملًا معه الفرح والحزن والحنين، ومُذكّرًا الإنسان بأن ما يجمعه بغيره أعمق بكثير مما يفرّقه عنه.
+                            </p>
+                        </div>
+
+                        <!-- Left Column: Hebrew (RTL) -->
+                        <div class="text-right md:border-r md:border-gold/25 md:pr-10">
+                            <div class="inline-block px-4 py-1 rounded-full border border-gold/30 bg-charcoal/80 text-gold text-xs sm:text-sm mb-5 tracking-wide hebrew-text">
+                                אודות הפרויקט
+                            </div>
+                            <p class="hebrew-text text-lg sm:text-[21px] text-gold-light/90 leading-[1.92]">
+                                האמנות היא השפה היחידה שאינה זקוקה לדרכון; היא נולדת במקום כלשהו בעולם, ואז נודדת אל לבבות שמעולם לא ראו את המקום ההוא, ושוכנת בהם כאילו נולדה בתוכם. השיר אינו מכיר גבולות, הציור אינו מכיר בלאום, והמנגינה אינה שואלת לשפתו של המאזין לפני שהיא נוגעת בנשמתו. כאשר המילים נכשלות בחציית המרחקים בין בני האדם, האמנות עוברת, נושאת עמה שמחה, עצב וגעגוע, ומזכירה לאדם שמה שמאחד בינו לבין האחר עמוק הרבה יותר ממה שמפריד ביניהם.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Ornamental Divider -->
+                    <div class="ornament-line mb-10">
+                        <span class="text-gold text-sm">❖</span>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="#artists" class="w-full sm:w-auto text-center px-8 py-3.5 rounded-full bg-gold text-obsidian font-semibold hover:bg-gold-light transition shadow-lg shadow-gold/10">
+                            استكشف عمالقة الطرب
+                        </a>
+                        <button type="button" onclick="openAddSongModal()" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-gold/40 text-ivory hover:border-gold-light hover:text-gold-light transition">
+                            + إضافة أغنية جديدة
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Fixed Artists Grid -->
+            <section id="artists" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+                <div class="text-center mb-12 sm:mb-14">
+                    <span class="text-gold text-xs tracking-widest uppercase font-serifEn" dir="ltr">Classical Icons • أرشيف الفنانين</span>
+                    <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-ivory mt-2 mb-3">عمالقة الطرب</h2>
+                    <p class="text-muted text-sm sm:text-base max-w-xl mx-auto">
+                        اختر فناناً لتصفح أغانيه المترجمة إلى العبرية مع الفيديو والهوامش اللغوية والثقافية
+                    </p>
+                </div>
+
+                <!-- 6 Anchored Artist Cards -->
+                <div id="artists-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                    <!-- Rendered dynamically by JS -->
+                </div>
+            </section>
+        </div>
+
+        <!-- 4. ARTIST SONGS LIST VIEW -->
+        <section id="artist-detail-view" class="hidden py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto fade-in">
+            <button type="button" onclick="showMainView()" class="inline-flex items-center gap-2 text-muted hover:text-gold-light transition mb-8 text-sm group">
+                <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                </svg>
+                <span>رجوع إلى قائمة الفنانين</span>
+            </button>
+
+            <div id="artist-header" class="bg-charcoal border border-gold/25 rounded-2xl p-6 sm:p-8 mb-10 flex flex-col sm:flex-row items-center gap-6 text-center sm:text-right">
+                <!-- Dynamic Artist Header -->
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <h3 class="font-amiri text-2xl sm:text-3xl text-ivory">الأغاني المترجمة</h3>
+                <button type="button" onclick="openAddSongModal(currentArtistId)" class="text-xs px-4 py-2 rounded-full border border-gold/45 text-gold hover:bg-gold hover:text-obsidian transition font-semibold">
+                    + إضافة أغنية لهذا الفنان
+                </button>
+            </div>
+
+            <div id="artist-songs-list" class="space-y-4">
+                <!-- Dynamic Songs List -->
+            </div>
+        </section>
+
+        <!-- 5. INTEGRATED SONG VIEWER -->
+        <section id="song-view" class="hidden py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto fade-in">
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+                <button type="button" onclick="backToArtist()" class="inline-flex items-center gap-2 text-muted hover:text-gold-light transition text-sm group">
+                    <svg class="w-4 h-4 transform group-hover:translate-x-1 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                    <span id="back-to-artist-label">رجوع إلى أغاني الفنان</span>
+                </button>
+                <button type="button" onclick="showMainView()" class="text-xs text-muted hover:text-gold-light underline underline-offset-4 transition">
+                    القائمة الرئيسية للفنانين
+                </button>
+            </div>
+
+            <div id="song-content" class="bg-charcoal border border-gold/25 rounded-2xl overflow-hidden shadow-2xl">
+                <!-- Dynamic Song Header, Hybrid Video Player, Side-by-side Lyrics, and Footnotes -->
+            </div>
+        </section>
+
+        <!-- 6. Methodology Section -->
+        <section id="methodology" class="mt-20 border-t border-gold/15 bg-charcoal/70 py-16 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-10">
+                    <span class="text-gold text-xs tracking-widest uppercase">منهجية العمل | מתודולוגיה</span>
+                    <h2 class="font-amiri text-3xl text-ivory mt-2">كيف نترجم الشجن؟</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-right">
+                    <div class="p-6 rounded-xl bg-surface border border-gold/15">
+                        <div class="text-gold font-amiri text-2xl mb-2">٠١. الروح قبل الحرف</div>
+                        <p class="text-sm text-muted leading-relaxed">
+                            لا نترجم الكلمة بمعزل عن إحساسها. الأولوية هي نقل الصورة الشعرية والانفعال النفسي للقارئ العبري بنفس الدفء الأصلي.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-xl bg-surface border border-gold/15">
+                        <div class="text-gold font-amiri text-2xl mb-2">٠٢. الجذور المشتركة</div>
+                        <p class="text-sm text-muted leading-relaxed">
+                            نستثمر القرابة السامية بين العربية والعبرية لإبراز التلاقي اللغوي والموسيقى الداخلية التي تجمع اللغتين.
+                        </p>
+                    </div>
+                    <div class="p-6 rounded-xl bg-surface border border-gold/15">
+                        <div class="text-gold font-amiri text-2xl mb-2">٠٣. الهوامش الثقافية</div>
+                        <p class="text-sm text-muted leading-relaxed">
+                            كل تعبير شعبي أو مجاز مصري أصيل يُرفق بهامش يوضح معناه الحرفي وسياقه الثقافي لضمان الفهم العميق.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-obsidian border-t border-gold/15 py-8 px-4 text-center text-xs text-muted">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="font-display text-base text-ivory/85" dir="ltr">
+                Egyptian <span class="text-gold italic">in</span> Hebrew — <span class="font-amiri" dir="rtl">أرشيف ترجمة الطرب الكلاسيكي</span>
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <p>محفوظ تلقائياً في متصفحك • جسر ثقافي بالموسيقى</p>
+                <button type="button" onclick="openResetConfirmModal()" class="text-muted hover:text-red-300 underline underline-offset-4 transition">
+                    إعادة تعيين البيانات الافتراضية
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal: Add New Song -->
+    <div id="add-song-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-charcoal border border-gold/30 rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl fade-in">
+            <button type="button" onclick="closeAddSongModal()" class="absolute top-5 left-5 text-muted hover:text-gold-light transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <h3 class="font-amiri text-2xl text-gold-light mb-1">إضافة أغنية جديدة</h3>
+            <p class="text-xs text-muted mb-6">تُحفظ الأغاني والترجمات وروابط الفيديو تلقائياً في متصفحك (`localStorage`).</p>
+
+            <form id="add-song-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">الفنان</label>
+                        <select id="form-artist" required class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold"></select>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">عنوان الأغنية (عربي)</label>
+                        <input id="form-title-ar" type="text" required placeholder="مثال: ألف ليلة وليلة" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">عنوان الأغنية (عبري)</label>
+                        <input id="form-title-he" type="text" required placeholder="אלף לילה ולילה" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory hebrew-text focus:outline-none focus:border-gold">
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div>
+                            <label class="block text-xs text-ivory/80 mb-1.5">السنة</label>
+                            <input id="form-year" type="text" placeholder="1969" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-ivory/80 mb-1.5">المزاج العام</label>
+                            <input id="form-mood" type="text" placeholder="شجن / حب" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">الشاعر</label>
+                        <input id="form-lyricist" type="text" placeholder="مرسي جميل عزيز" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                    </div>
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">الملحن</label>
+                        <input id="form-composer" type="text" placeholder="بليغ حمدي" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">كلمات الأغنية (عربي - كل سطر في سطر)</label>
+                        <textarea id="form-lyrics-ar" rows="5" required placeholder="يا حبيبي الليل وسماه&#10;ونجومه وقمره وقمره وسهره" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-ivory font-amiri text-base focus:outline-none focus:border-gold"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">الترجمة (عبري - كل سطر مقابل سطره)</label>
+                        <textarea id="form-lyrics-he" rows="5" required placeholder="אהובי, הלילה ושמיו&#10;כוכביו, ירחו וערניו" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-ivory hebrew-text text-base focus:outline-none focus:border-gold"></textarea>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs text-ivory/80 mb-1.5">الهوامش اللغوية والثقافية</label>
+                    <textarea id="form-notes" rows="2" placeholder="اشرح التعبيرات العامية أو الاستعارات أو الجذور السامية المشتركة..." class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold"></textarea>
+                </div>
+
+                <!-- Hybrid Video Source -->
+                <div class="p-4 rounded-xl bg-obsidian/80 border border-gold/20 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs font-semibold text-gold-light">الفيديو المرافق للأغنية (اختياري)</span>
+                        <span class="text-[11px] text-muted">يدعم يوتيوب أو MP4</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs text-ivory/80 mb-1.5">مصدر الفيديو</label>
+                            <select id="form-video-type" onchange="toggleFormVideoInputs()" class="w-full bg-charcoal border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                                <option value="none">بدون فيديو</option>
+                                <option value="youtube">رابط يوتيوب</option>
+                                <option value="mp4">ملف MP4 من الجهاز أو مسار</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs text-ivory/80 mb-1.5">توقيت المقطع (اختياري)</label>
+                            <input id="form-video-cue" type="text" placeholder="مثال: 02:15 - المطلع الثاني" class="w-full bg-charcoal border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                        </div>
+                    </div>
+
+                    <div id="form-youtube-group" class="hidden">
+                        <label class="block text-xs text-ivory/80 mb-1.5">رابط يوتيوب (Watch / Share / Shorts)</label>
+                        <input id="form-youtube-url" type="url" placeholder="https://www.youtube.com/watch?v=..." class="w-full bg-charcoal border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                    </div>
+
+                    <div id="form-mp4-group" class="hidden space-y-2.5">
+                        <div>
+                            <label class="block text-xs text-ivory/80 mb-1.5">اختيار ملف MP4 من الجهاز (معاينة فورية)</label>
+                            <input id="form-mp4-file" type="file" accept="video/mp4,video/*" onchange="handleFormMp4FileChange(event)" class="w-full bg-charcoal border border-gold/25 rounded-lg px-3 py-2 text-xs text-ivory file:ml-3 file:px-3 file:py-1 file:rounded-full file:border-0 file:bg-gold/15 file:text-gold hover:file:bg-gold hover:file:text-obsidian transition">
+                            <p id="form-mp4-filename" class="text-[11px] text-muted mt-1"></p>
+                        </div>
+                        <div>
+                            <label class="block text-xs text-ivory/80 mb-1.5">أو مسار / اسم ملف MP4 مباشر (يُحفظ دائماً)</label>
+                            <input id="form-mp4-url" type="text" placeholder="مثال: atlal.mp4 أو https://example.com/clip.mp4" class="w-full bg-charcoal border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-3 flex items-center justify-end gap-3">
+                    <button type="button" onclick="closeAddSongModal()" class="px-5 py-2 rounded-full border border-muted/30 text-muted hover:text-ivory text-sm transition">
+                        إلغاء
+                    </button>
+                    <button type="submit" class="px-6 py-2 rounded-full bg-gold text-obsidian font-semibold hover:bg-gold-light text-sm transition">
+                        حفظ وعرض الأغنية
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal: Edit Song Video -->
+    <div id="edit-video-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-charcoal border border-gold/30 rounded-2xl w-full max-w-lg p-6 sm:p-7 relative shadow-2xl fade-in">
+            <button type="button" onclick="closeEditVideoModal()" class="absolute top-5 left-5 text-muted hover:text-gold-light transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <h3 class="font-amiri text-2xl text-gold-light mb-1">تعديل الفيديو المرافق</h3>
+            <p id="edit-video-song-label" class="text-xs text-muted mb-5">إرفاق أو تبديل رابط يوتيوب أو ملف MP4</p>
+
+            <form id="edit-video-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">مصدر الفيديو</label>
+                        <select id="edit-video-type" onchange="toggleEditVideoInputs()" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                            <option value="none">بدون فيديو</option>
+                            <option value="youtube">رابط يوتيوب</option>
+                            <option value="mp4">ملف MP4 من الجهاز أو مسار</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">توقيت المقطع (اختياري)</label>
+                        <input id="edit-video-cue" type="text" placeholder="مثال: 01:10 - المذهب" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+
+                <div id="edit-youtube-group" class="hidden">
+                    <label class="block text-xs text-ivory/80 mb-1.5">رابط يوتيوب</label>
+                    <input id="edit-youtube-url" type="url" placeholder="https://www.youtube.com/watch?v=..." class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                </div>
+
+                <div id="edit-mp4-group" class="hidden space-y-2.5">
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">اختيار ملف MP4 من الجهاز</label>
+                        <input id="edit-mp4-file" type="file" accept="video/mp4,video/*" onchange="handleEditMp4FileChange(event)" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-xs text-ivory file:ml-3 file:px-3 file:py-1 file:rounded-full file:border-0 file:bg-gold/15 file:text-gold hover:file:bg-gold hover:file:text-obsidian transition">
+                        <p id="edit-mp4-filename" class="text-[11px] text-muted mt-1"></p>
+                    </div>
+                    <div>
+                        <label class="block text-xs text-ivory/80 mb-1.5">أو مسار / اسم ملف MP4 مباشر</label>
+                        <input id="edit-mp4-url" type="text" placeholder="مثال: atlal.mp4 أو https://example.com/clip.mp4" class="w-full bg-obsidian border border-gold/25 rounded-lg px-3 py-2 text-sm text-ivory focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+
+                <div class="pt-2 flex flex-wrap items-center justify-between gap-3">
+                    <button type="button" onclick="clearCurrentSongVideo()" class="px-4 py-2 rounded-full border border-red-500/35 text-red-300 hover:bg-red-500/10 text-xs transition">
+                        إزالة الفيديو
+                    </button>
+                    <div class="flex items-center gap-2">
+                        <button type="button" onclick="closeEditVideoModal()" class="px-4 py-2 rounded-full border border-muted/30 text-muted hover:text-ivory text-xs transition">
+                            إلغاء
+                        </button>
+                        <button type="submit" class="px-5 py-2 rounded-full bg-gold text-obsidian font-semibold hover:bg-gold-light text-xs transition">
+                            حفظ الفيديو
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal: Custom Reset Confirmation (No native confirm/alert) -->
+    <div id="reset-confirm-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-charcoal border border-gold/30 rounded-2xl w-full max-w-md p-6 relative shadow-2xl fade-in text-center">
+            <h3 class="font-amiri text-2xl text-gold-light mb-2">إعادة تعيين الأرشيف</h3>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+                هل تريد مسح جميع التعديلات المحفوظة في المتصفح والعودة إلى الفنانين الستة والأغاني الافتراضية؟
+            </p>
+            <div class="flex items-center justify-center gap-3">
+                <button type="button" onclick="closeResetConfirmModal()" class="px-5 py-2 rounded-full border border-muted/30 text-muted hover:text-ivory text-sm transition">
+                    إلغاء
+                </button>
+                <button type="button" onclick="confirmResetToDefaults()" class="px-5 py-2 rounded-full bg-red-600/90 hover:bg-red-500 text-ivory font-semibold text-sm transition">
+                    نعم، إعادة التعيين
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden bg-surface border border-gold/55 text-ivory px-6 py-3 rounded-full shadow-2xl text-sm flex items-center gap-2 whitespace-nowrap">
+        <span class="text-gold">✦</span>
+        <span id="toast-message">تم الحفظ تلقائياً</span>
+    </div>
+
+    <script>
+        const STORAGE_KEY = 'egyptian_in_hebrew_archive_v1';
+
+        // Permanently anchored 6 classic artists & curated excerpts (no forced video_1.mp4 on الأطلال)
+        const DEFAULT_ARTISTS = [
+            {
+                id: 'umm-kulthum',
+                nameAr: 'أم كلثوم',
+                nameHe: 'אום כולתום',
+                epithet: 'كوكب الشرق',
+                initials: 'أ.ك',
+                image: '1000079471.jpg',
+                songs: [
+                    {
+                        id: 'al-atlal-sample',
+                        titleAr: 'الأطلال (مقطع)',
+                        titleHe: 'ההריסות (החורבות)',
+                        year: '1966',
+                        lyricist: 'إبراهيم ناجي',
+                        composer: 'رياض السنباطي',
+                        mood: 'شجن وخذلان',
+                        verses: [
+                            { ar: 'يا فُؤادي لا تَسَلْ أَيْنَ الهَوى', he: 'לִבִּי, אַל תִּשְׁאַל הֵיכָן הָאַהֲבָה' },
+                            { ar: 'كَانَ صَرْحاً مِنْ خَيالٍ فَهَوى', he: 'הִיא הָיְתָה אַרְמוֹן מִדִּמְיוֹן שֶׁקָּרַס' },
+                            { ar: 'اسْقِني واشْرَبْ على أَطْلالِهِ', he: 'הַשְׁקֵנִי וּשְׁתֵה עַל חוֹרְבוֹתֶיהָ' },
+                            { ar: 'وارْوِ عَنِّي طالَما الدَّمْعُ رَوى', he: 'וְסַפֵּר בִּשְׁמִי כְּפִי שֶׁהַדִּמְעָה סִפְּרָה' }
+                        ],
+                        notes: 'استُخدم الجذر السامي المشترك في كلمة "أطلال" (חורבות - خراب/أثر باقٍ)، و"دمع" (דמעה - دمعة). في البيت الثاني، تُرجمت كلمة "صرح" إلى "ארמון" (قصر/بناء شامخ) لنقل ضخامة الحلم الذي انهار فجأة.'
+                    }
+                ]
+            },
+            {
+                id: 'abdel-halim',
+                nameAr: 'عبد الحليم حافظ',
+                nameHe: 'עבד אל-חלים חאפז',
+                epithet: 'العندليب الأسمر',
+                initials: 'ع.ح',
+                image: '1000084595.jpg',
+                songs: [
+                    {
+                        id: 'sawah-sample',
+                        titleAr: 'سواح (مقطع)',
+                        titleHe: 'נודד (הַנּוֹדֵד)',
+                        year: '1967',
+                        lyricist: 'محمد حمزة',
+                        composer: 'بليغ حمدي',
+                        mood: 'حنين وشوق',
+                        verses: [
+                            { ar: 'سَوَّاحْ.. ومَاشِي فِي البِلادْ سَوَّاحْ', he: 'נוֹדֵד.. וְהוֹלֵךְ בָּאֲרָצוֹת נוֹדֵד' },
+                            { ar: 'والخَطْوَة بِيْنِي وبِيْن حَبِيبِي بَرَاحْ', he: 'וְהַצַּעַד בֵּינִי לְבֵין אֲהוּבָתִי רָחוֹק וּפָתוּחַ' },
+                            { ar: 'مَشْوارْ بَعِيدْ.. وأنا فِيه غَرِيبْ', he: 'דֶּרֶךְ אֲרוּכָּה.. וַאֲנִי בָּהּ זָר' },
+                            { ar: 'واللَّيْل يِطُولْ.. وأنا مَالِي حَبِيبْ', he: 'וְהַלַּיְלָה מִתְאָרֵךְ.. וְאֵין לִי אֲהוּבָה' }
+                        ],
+                        notes: 'كلمة "سواح" في العامية المصرية تحمل شجنة الترحال بحثاً عن الحبيب وليس السياحة بالمعنى الحديث، لذلك كان المقابل الأدق بالعبرية هو "נודד" (التائه/الرحّالة). وتظهر القرابة الواضحة في "الليل" (הלילה) و"بين" (בין).'
+                    }
+                ]
+            },
+            {
+                id: 'najat',
+                nameAr: 'نجاة الصغيرة',
+                nameHe: "נג'את אל-סע'ירה",
+                epithet: 'صوت الرقة والهدوء',
+                initials: 'ن.ص',
+                image: '1000096168.jpg',
+                songs: [
+                    {
+                        id: 'oyoun-al-qalb',
+                        titleAr: 'عيون القلب (مقطع)',
+                        titleHe: 'עֵינֵי הַלֵּב',
+                        year: '1980',
+                        lyricist: 'عبد الرحمن الأبنودي',
+                        composer: 'محمد الموجي',
+                        mood: 'رومانسية هادئة',
+                        verses: [
+                            { ar: 'عُيُونِ القَلْبِ سَهْرَانَة.. مَا بِتْنَامْشِي', he: 'עֵינֵי הַלֵּב עֵרוֹת.. אֵינָן נִרְדָּמוֹת' },
+                            { ar: 'لَا أَنَا صَاحِيَة وَلَا نَايْمَة.. مَا بَاقْدَرْشِي', he: 'לֹא אֲנִי עֵרָה וְלֹא יְשֵׁנָה.. אֵינִי יְכוֹלָה' },
+                            { ar: 'يَبَاتِ الشَّوْقِ فِي قَلْبِي.. يِبَاتْ يِسْأَلْ', he: 'הַגַּעְגּוּעַ לָן בְּלִבִּי.. לוֹן וְשׁוֹאֵל' },
+                            { ar: 'ومِنْ كُتْرِ السَّهَرِ يِتْعَبْ.. وِيِتْأَمَّلْ', he: 'וּמֵרוֹב עֵרוּת הוּא מִתְעַיֵּף.. וּמִתְבּוֹנֵן' }
+                        ],
+                        notes: 'استعارة "عيون القلب" تُترجم حرفياً وبسلاسة لأن الصورتين متطابقتان شعرياً (עֵינֵי הַלֵּב). لاحظ التطابق الصوتي والدلالي بين "قلب" (לֵב) و"عين" (עַיִן) و"يسأل" (שׁוֹאֵל).'
+                    }
+                ]
+            },
+            {
+                id: 'warda',
+                nameAr: 'وردة الجزائرية',
+                nameHe: "ורדה אל-ג'זאיריה",
+                epithet: 'أميرة الطرب',
+                initials: 'و.ج',
+                image: '1000063679.jpg',
+                songs: [
+                    {
+                        id: 'batwaness-bik',
+                        titleAr: 'بتونس بيك (مقطع)',
+                        titleHe: 'מְפִיגָה אֶת הַבְּדִידוּת בְּךָ',
+                        year: '1992',
+                        lyricist: 'عمر بطيشة',
+                        composer: 'صلاح الشرنوبي',
+                        mood: 'حنين ومودة',
+                        verses: [
+                            { ar: 'بَتْوَنِّسْ بِيكْ.. وَأَنْتَ مَعَايَا', he: 'אֲנִי מְפִיגָה אֶת הַבְּדִידוּת בְּךָ.. כְּשֶׁאַתָּה אִתִּי' },
+                            { ar: 'بَتْوَنِّسْ بِيكْ.. وَبَلَاقِي فِي قُرْبَكْ دُنْيَايَا', he: 'אֲנִי נִתְמֶכֶת בְּךָ.. וּמוֹצֵאת בְּקִרְבָתְךָ אֶת עוֹלָמִי' },
+                            { ar: 'لَمَّا تِقَرَّبْ أَنَا بَتْوَنِّسْ بِيكْ', he: 'כְּשֶׁאַתָּה מִתְקָרֵב אֲנִי נִרְגַּעַת בְּךָ' },
+                            { ar: 'وَلَمَّا تِبْعِدْ أَنَا بَتْوَنِّسْ بِيكْ', he: 'וְכְשֶׁאַתָּה מִתְרַחֵק אֲנִי מַמְשִׁיכָה לִחְיוֹת בְּזִכְרוֹנְךָ' }
+                        ],
+                        notes: 'الفعل المصري "بتونس بيك" (من الأُنس) ليس له مقابل كلمة واحدة مباشرة في العبرية الحديثة، لذلك عالجناه بوصف الإحساس: "מפיגה את הבדידות בך" (أبدد الوحدة بك). هذا مثال حي على ترجمة المعنى لا الحرف.'
+                    }
+                ]
+            },
+            {
+                id: 'mayada',
+                nameAr: 'ميادة الحناوي',
+                nameHe: 'מיאדה אל-חנאווי',
+                epithet: 'مطربة الجيل',
+                initials: 'م.ح',
+                image: '1000075659.jpg',
+                songs: [
+                    {
+                        id: 'ana-baashaqak',
+                        titleAr: 'أنا بعشقك (مقطع)',
+                        titleHe: 'אֲנִי אוֹהֶבֶת אוֹתְךָ בְּעֶצְמַת הַנֶּפֶשׁ',
+                        year: '1984',
+                        lyricist: 'بليغ حمدي',
+                        composer: 'بليغ حمدي',
+                        mood: 'عشق وشغف',
+                        verses: [
+                            { ar: 'أَنَا بَعْشَقَكْ.. أَنَا كُلِّي لَكْ', he: 'אֲנִי מְאוֹהֶבֶת בְּךָ עַד כְּלוֹת.. כּוּלִּי שֶׁלְּךָ' },
+                            { ar: 'أَنَا عُمْرِي لَكْ.. يَا مَن مَلَكْ', he: 'חַיַּי שֶׁלְּךָ.. הוֹ מִי שֶׁמָּלַךְ עַל לִבִּי' },
+                            { ar: 'كُلَّ المَشَاعِرْ وَالْحَيَاة', he: 'עַל כָּל הָרְגָשׁוֹת וְהַחַיִּים' },
+                            { ar: 'وَاللهِ أَنَا.. أَنَا بَعْشَقَكْ', he: 'וְחַיֵּי אֱלֹהִים.. אֲנִי אוֹהֶבֶת אוֹתְךָ בִּלְבַד' }
+                        ],
+                        notes: 'كلمة "عشق" أعمق من مجرد حب، فهي تجمع الولع والتعلق الكامل؛ لذا أضفنا "עד כלות" (حتى الفناء/بأقصى ما في النفس) لإيصال الكثافة العاطفية التي غنّتها ميادة.'
+                    }
+                ]
+            },
+            {
+                id: 'fairuz',
+                nameAr: 'فيروز',
+                nameHe: 'פיירוז',
+                epithet: 'جارة القمر',
+                initials: 'ف.ر',
+                image: '1000072742.jpg',
+                songs: [
+                    {
+                        id: 'nassam-alayna',
+                        titleAr: 'نسم علينا الهوى (مقطع)',
+                        titleHe: 'הָרוּחַ נָשְׁבָה עָלֵינוּ',
+                        year: '1967',
+                        lyricist: 'الأخوين رحباني',
+                        composer: 'الأخوين رحباني',
+                        mood: 'حنين إلى الوطن',
+                        verses: [
+                            { ar: 'نَسَّمَ عَلَيْنَا الهَوَى مِنْ مَفْرَقِ الوَادِي', he: 'הָרוּחַ נָשְׁבָה עָלֵינוּ מִפַּרְשַׁת הַוָּאדִי' },
+                            { ar: 'يَا هَوَى دَخْلَ الهَوَى.. خُدْنِي عَلَى بْلَادِي', he: 'הוֹ רוּחַ, בְּשֵׁם הָרוּחַ.. קְחִי אוֹתִי לְאַרְצִי' },
+                            { ar: 'يَا هَوَى يَا هَوَى يَا لِّي طَايِرْ بِالهَوَى', he: 'הוֹ רוּחַ, הוֹ רוּחַ הַמְּרַחֶפֶת בָּאֲוִיר' },
+                            { ar: 'فِي مَطْرَحٍ مَا بِتِقْعُدِ.. خُدْنِي عَلَى بْلَادِي', he: 'לַמָּקוֹם בּוֹ אַתְּ נָחָה.. קְחִי אוֹתִי לְאַרְצִי' }
+                        ],
+                        notes: 'كلمة "الهوى" في الأغنية الشامية تحمل لعباً لغوياً مزدوجاً: النسيم/الهواء (רוח/אוויר) والعشق (אהבה). وعبارة "دخل الهوى" هي صيغة استغاثة وتوسل شامية تُرجمت معنوياً إلى "בשם הרוח" (بحق الريح).'
+                    }
+                ]
+            }
+        ];
+
+        // App State
+        let artistsData = [];
+        let currentArtistId = null;
+        let currentSongId = null;
+        let pendingFormMp4BlobUrl = null;
+        let pendingFormMp4Name = '';
+        let pendingEditMp4BlobUrl = null;
+        let pendingEditMp4Name = '';
+        let songVideoCollapsed = false;
+        let toastTimer = null;
+
+        // Safe Storage Initialization (guarantees the 6 anchored artists always exist)
+        function initData() {
+            let loaded = null;
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (raw) loaded = JSON.parse(raw);
+            } catch (err) {
+                console.warn('Could not read localStorage:', err);
+            }
+
+            if (Array.isArray(loaded) && loaded.length > 0) {
+                artistsData = DEFAULT_ARTISTS.map(defArtist => {
+                    const savedArtist = loaded.find(a => a.id === defArtist.id);
+                    if (!savedArtist) return JSON.parse(JSON.stringify(defArtist));
+
+                    const savedSongs = Array.isArray(savedArtist.songs) && savedArtist.songs.length > 0
+                        ? savedArtist.songs
+                        : JSON.parse(JSON.stringify(defArtist.songs));
+
+                    return {
+                        ...defArtist,
+                        image: savedArtist.image || defArtist.image,
+                        songs: savedSongs
+                    };
+                });
+            } else {
+                artistsData = JSON.parse(JSON.stringify(DEFAULT_ARTISTS));
+            }
+        }
+
+        function saveData(showAutoToast = false) {
+            const sanitized = artistsData.map(artist => ({
+                ...artist,
+                songs: artist.songs.map(song => {
+                    const { mp4BlobUrl, ...rest } = song;
+                    return rest;
+                })
+            }));
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(sanitized));
+                if (showAutoToast) showToast('تم الحفظ تلقائياً');
+                return true;
+            } catch (err) {
+                console.warn('Could not save to localStorage:', err);
+                showToast('تعذّر الحفظ التلقائي: مساحة التخزين في المتصفح ممتلئة');
+                return false;
+            }
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('hidden'), 3200);
+        }
+
+        // Reset Confirmation Modal
+        function openResetConfirmModal() {
+            document.getElementById('reset-confirm-modal').classList.remove('hidden');
+        }
+        function closeResetConfirmModal() {
+            document.getElementById('reset-confirm-modal').classList.add('hidden');
+        }
+        function confirmResetToDefaults() {
+            try {
+                localStorage.removeItem(STORAGE_KEY);
+            } catch (err) {
+                console.warn('Could not clear localStorage:', err);
+            }
+            artistsData = JSON.parse(JSON.stringify(DEFAULT_ARTISTS));
+            currentArtistId = null;
+            currentSongId = null;
+            closeResetConfirmModal();
+            showMainView();
+            showToast('تمت إعادة تعيين البيانات الافتراضية');
+        }
+
+        // YouTube URL Converter
+        function extractYouTubeEmbedUrl(rawUrl) {
+            if (!rawUrl) return '';
+            const trimmed = rawUrl.trim();
+            try {
+                const parsed = new URL(trimmed);
+                const host = parsed.hostname.replace(/^www\./, '').toLowerCase();
+                let videoId = '';
+
+                if (host === 'youtu.be') {
+                    videoId = parsed.pathname.split('/').filter(Boolean)[0] || '';
+                } else if (host.endsWith('youtube.com') || host.endsWith('youtube-nocookie.com')) {
+                    if (parsed.pathname === '/watch') {
+                        videoId = parsed.searchParams.get('v') || '';
+                    } else if (parsed.pathname.startsWith('/shorts/')) {
+                        videoId = parsed.pathname.split('/shorts/')[1]?.split('/')[0] || '';
+                    } else if (parsed.pathname.startsWith('/embed/')) {
+                        videoId = parsed.pathname.split('/embed/')[1]?.split('/')[0] || '';
+                    } else if (parsed.pathname.startsWith('/live/')) {
+                        videoId = parsed.pathname.split('/live/')[1]?.split('/')[0] || '';
+                    }
+                }
+                videoId = videoId.replace(/[^a-zA-Z0-9_-]/g, '');
+                return videoId ? `https://www.youtube-nocookie.com/embed/${videoId}` : '';
+            } catch (err) {
+                const match = trimmed.match(/(?:v=|\/shorts\/|\/embed\/|youtu\.be\/)([a-zA-Z0-9_-]{6,})/);
+                return match ? `https://www.youtube-nocookie.com/embed/${match[1]}` : '';
+            }
+        }
+
+        function getSongVideoConfig(song) {
+            if (!song) return null;
+            const type = song.videoType || 'none';
+            const cue = (song.videoCue || '').trim();
+
+            if (type === 'youtube') {
+                const embedUrl = extractYouTubeEmbedUrl(song.youtubeUrl || '');
+                if (!embedUrl) return null;
+                return { type: 'youtube', embedUrl, cue };
+            }
+            if (type === 'mp4') {
+                const src = (song.mp4BlobUrl || song.mp4Url || '').trim();
+                if (!src) return null;
+                return { type: 'mp4', src, fileName: song.mp4FileName || '', cue };
+            }
+            return null;
+        }
+
+        // Artist Image Upload (Base64 persisted to localStorage with >1.5MB warning)
+        function triggerArtistImageUpload(event, artistId) {
+            event.stopPropagation();
+            const input = document.getElementById(`upload-${artistId}`);
+            if (input) input.click();
+        }
+
+        function handleArtistImageUpload(event, artistId) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+
+            if (file.size > 1.5 * 1024 * 1024) {
+                showToast('تنبيه: حجم الصورة أكبر من 1.5 ميجا وقد لا تُحفظ بعد التحديث');
+            }
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const artist = artistsData.find(a => a.id === artistId);
+                if (!artist) return;
+                artist.image = e.target.result;
+                const savedOk = saveData(false);
+                renderArtistsGrid();
+                if (savedOk) showToast(`تم حفظ صورة ${artist.nameAr} تلقائياً`);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // Render Fixed Artists Grid
+        function renderArtistsGrid() {
+            const grid = document.getElementById('artists-grid');
+            grid.innerHTML = artistsData.map(artist => `
+                <div onclick="openArtist('${artist.id}')" role="button" tabindex="0" class="artist-card rounded-2xl text-center flex flex-col group cursor-pointer w-full relative">
+                    <div class="relative w-full aspect-[4/3] overflow-hidden bg-obsidian border-b border-gold/15">
+                        <img
+                            src="${artist.image || ''}"
+                            alt="${artist.nameAr}"
+                            class="artist-portrait w-full h-full object-cover object-top"
+                            onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                        />
+                        <!-- Graceful Gold Monogram Fallback -->
+                        <div class="hidden w-full h-full flex items-center justify-center bg-charcoal">
+                            <div class="vinyl-ring w-20 h-20 sm:w-24 sm:h-24 rounded-full flex items-center justify-center relative">
+                                <span class="font-amiri text-2xl sm:text-3xl font-bold text-gold">${artist.initials}</span>
+                                <div class="w-2.5 h-2.5 rounded-full bg-obsidian border border-gold/40 absolute bottom-3 opacity-70"></div>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0e0e12] via-[#0e0e12]/20 to-transparent pointer-events-none"></div>
+
+                        <!-- Camera Upload Button -->
+                        <button
+                            type="button"
+                            title="تغيير صورة ${artist.nameAr}"
+                            onclick="triggerArtistImageUpload(event, '${artist.id}')"
+                            class="absolute top-3 left-3 z-10 w-8 h-8 rounded-full bg-obsidian/75 hover:bg-gold text-ivory/85 hover:text-obsidian border border-gold/35 flex items-center justify-center backdrop-blur-sm transition shadow-lg"
+                        >
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.75">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h1.5a2 2 0 001.6-.8l.8-1.067A2 2 0 0110.5 4.333h3a2 2 0 011.6.8l.8 1.067a2 2 0 001.6.8H19a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                        </button>
+                        <input
+                            id="upload-${artist.id}"
+                            type="file"
+                            accept="image/*"
+                            class="hidden"
+                            onchange="handleArtistImageUpload(event, '${artist.id}')"
+                        />
+                    </div>
+
+                    <div class="p-6 flex flex-col items-center flex-grow relative -mt-3">
+                        <h3 class="font-amiri text-2xl sm:text-3xl font-bold text-ivory group-hover:text-gold-light transition mb-1">${artist.nameAr}</h3>
+                        <p class="hebrew-text text-gold-light/85 text-base sm:text-lg mb-1.5">${artist.nameHe}</p>
+                        <p class="text-xs text-muted mb-5">${artist.epithet}</p>
+                        <div class="mt-auto inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-obsidian/80 border border-gold/25 text-[11px] text-ivory/85">
+                            <span class="text-gold">♪</span>
+                            <span>${artist.songs.length} ${artist.songs.length === 1 ? 'أغنية مترجمة' : 'أغانٍ مترجمة'}</span>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // View Navigation
+        function showMainView() {
+            document.getElementById('home-view').classList.remove('hidden');
+            document.getElementById('artist-detail-view').classList.add('hidden');
+            document.getElementById('song-view').classList.add('hidden');
+            renderArtistsGrid();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function openArtist(artistId) {
+            currentArtistId = artistId;
+            const artist = artistsData.find(a => a.id === artistId);
+            if (!artist) return;
+
+            document.getElementById('home-view').classList.add('hidden');
+            document.getElementById('song-view').classList.add('hidden');
+            document.getElementById('artist-detail-view').classList.remove('hidden');
+
+            document.getElementById('artist-header').innerHTML = `
+                <div class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden border border-gold/45 bg-obsidian shrink-0 shadow-lg">
+                    <img
+                        src="${artist.image || ''}"
+                        alt="${artist.nameAr}"
+                        class="artist-portrait w-full h-full object-cover object-top"
+                        onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                    />
+                    <div class="hidden vinyl-ring w-full h-full flex items-center justify-center">
+                        <span class="font-amiri text-3xl font-bold text-gold">${artist.initials}</span>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="font-amiri text-3xl sm:text-4xl font-bold text-ivory">${artist.nameAr}</h2>
+                    <p class="hebrew-text text-xl text-gold-light mt-1">${artist.nameHe}</p>
+                    <p class="text-sm text-muted mt-1">${artist.epithet} • ${artist.songs.length} ${artist.songs.length === 1 ? 'عمل متاح' : 'أعمال متاحة'}</p>
+                </div>
+            `;
+
+            const songsList = document.getElementById('artist-songs-list');
+            songsList.innerHTML = artist.songs.map(song => `
+                <div onclick="openSong('${artist.id}', '${song.id}')" class="p-5 sm:p-6 rounded-xl bg-charcoal border border-gold/20 hover:border-gold-light/65 transition cursor-pointer flex flex-col sm:flex-row sm:items-center justify-between gap-4 group">
+                    <div>
+                        <h4 class="font-amiri text-2xl text-ivory group-hover:text-gold-light transition">${song.titleAr}</h4>
+                        <p class="hebrew-text text-gold-light/80 text-base mt-0.5">${song.titleHe}</p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2 text-xs">
+                        ${song.year ? `<span class="px-3 py-1 rounded-full bg-obsidian border border-gold/15 text-muted">${song.year}</span>` : ''}
+                        ${song.mood ? `<span class="px-3 py-1 rounded-full bg-obsidian border border-gold/15 text-gold/90">${song.mood}</span>` : ''}
+                        <span class="px-3 py-1 rounded-full bg-gold/10 text-gold border border-gold/30 group-hover:bg-gold group-hover:text-obsidian transition font-semibold">عرض الترجمة ←</span>
+                    </div>
+                </div>
+            `).join('');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function openSong(artistId, songId) {
+            currentArtistId = artistId;
+            currentSongId = songId;
+            songVideoCollapsed = false;
+
+            const artist = artistsData.find(a => a.id === artistId);
+            const song = artist?.songs.find(s => s.id === songId);
+            if (!artist || !song) return;
+
+            document.getElementById('home-view').classList.add('hidden');
+            document.getElementById('artist-detail-view').classList.add('hidden');
+            document.getElementById('song-view').classList.remove('hidden');
+
+            document.getElementById('back-to-artist-label').textContent = `رجوع إلى أغاني ${artist.nameAr}`;
+
+            const videoConfig = getSongVideoConfig(song);
+            const videoPlayerHtml = videoConfig ? `
+                <div class="mx-6 sm:mx-10 mt-6 rounded-2xl bg-obsidian/90 border border-gold/35 overflow-hidden shadow-xl">
+                    <div class="px-4 sm:px-6 py-3 bg-surface/85 border-b border-gold/15 flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-gold-light">
+                                <span>▶</span>
+                                <span>${videoConfig.type === 'youtube' ? 'مشغّل يوتيوب' : 'مشغّل MP4'}</span>
+                            </span>
+                            ${videoConfig.cue ? `<span class="px-2.5 py-0.5 rounded-full bg-gold/10 border border-gold/30 text-[11px] text-gold-light">${videoConfig.cue}</span>` : ''}
+                            ${videoConfig.fileName ? `<span class="text-[11px] text-muted">${videoConfig.fileName}</span>` : ''}
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="toggleSongVideoCollapse()" class="px-3 py-1 rounded-full border border-gold/25 text-ivory/80 hover:text-gold-light text-[11px] transition">
+                                <span id="toggle-video-label">إخفاء المشغّل</span>
+                            </button>
+                            <button type="button" onclick="openEditVideoModal()" class="px-3 py-1 rounded-full border border-gold/45 text-gold hover:bg-gold hover:text-obsidian text-[11px] font-semibold transition">
+                                تعديل الفيديو
+                            </button>
+                            <button type="button" onclick="clearCurrentSongVideo()" class="px-3 py-1 rounded-full border border-red-500/35 text-red-300 hover:bg-red-500/10 text-[11px] transition">
+                                إزالة
+                            </button>
+                        </div>
+                    </div>
+                    <div id="song-video-body" class="p-3 sm:p-5">
+                        ${videoConfig.type === 'youtube' ? `
+                            <div class="relative w-full aspect-video rounded-xl overflow-hidden border border-gold/20 bg-black">
+                                <iframe
+                                    src="${videoConfig.embedUrl}"
+                                    title="${song.titleAr}"
+                                    class="w-full h-full"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen
+                                    loading="lazy"
+                                ></iframe>
+                            </div>
+                        ` : `
+                            <div class="rounded-xl overflow-hidden border border-gold/20 bg-black">
+                                <video controls playsinline preload="metadata" class="w-full max-h-[460px] bg-black" onerror="const note = document.getElementById('mp4-fallback-note'); if (note) note.classList.remove('hidden');">
+                                    <source src="${videoConfig.src}" type="video/mp4" onerror="const note = document.getElementById('mp4-fallback-note'); if (note) note.classList.remove('hidden');">
+                                    المتصفح لا يدعم تشغيل ملفات MP4 مباشرة.
+                                </video>
+                            </div>
+                            <div id="mp4-fallback-note" class="hidden mt-3 p-3.5 rounded-xl bg-charcoal border border-gold/30 text-xs text-ivory/85 flex items-start gap-2.5">
+                                <span class="text-gold text-sm leading-none mt-0.5">✦</span>
+                                <p class="leading-relaxed">
+                                    تعذّر العثور على الملف <strong class="text-gold-light" dir="ltr">${videoConfig.src}</strong>. يرجى التأكد من وضع ملف الفيديو بنفس الاسم داخل نفس المجلد مع <strong class="text-gold-light" dir="ltr">index.html</strong>، أو اضغط على <strong>"تعديل الفيديو"</strong> لاختيار الملف من جهازك للمعاينة الفورية.
+                                </p>
+                            </div>
+                        `}
+                    </div>
+                </div>
+            ` : '';
+
+            const versesHtml = song.verses.map((v, idx) => `
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 py-5 ${idx !== song.verses.length - 1 ? 'border-b border-gold/10' : ''} items-center">
+                    <div class="text-right">
+                        <p class="font-amiri text-2xl sm:text-[26px] leading-relaxed text-ivory">${v.ar}</p>
+                    </div>
+                    <div class="text-right md:border-r md:border-gold/15 md:pr-8">
+                        <p class="hebrew-text text-xl sm:text-2xl leading-relaxed text-gold-light">${v.he}</p>
+                    </div>
+                </div>
+            `).join('');
+
+            document.getElementById('song-content').innerHTML = `
+                <div class="p-6 sm:p-10 bg-surface border-b border-gold/20 text-center">
+                    <p class="text-xs text-gold tracking-widest mb-2">${artist.nameAr} • <span class="hebrew-text">${artist.nameHe}</span></p>
+                    <h2 class="font-amiri text-3xl sm:text-5xl font-bold text-ivory mb-2">${song.titleAr}</h2>
+                    <p class="hebrew-text text-xl sm:text-2xl text-gold-light/90 mb-6">${song.titleHe}</p>
+
+                    <div class="flex flex-wrap items-center justify-center gap-3 text-xs text-muted">
+                        ${song.year ? `<span class="px-3 py-1 rounded-full bg-obsidian border border-gold/15">السنة: <strong class="text-ivory">${song.year}</strong></span>` : ''}
+                        ${song.lyricist ? `<span class="px-3 py-1 rounded-full bg-obsidian border border-gold/15">كلمات: <strong class="text-ivory">${song.lyricist}</strong></span>` : ''}
+                        ${song.composer ? `<span class="px-3 py-1 rounded-full bg-obsidian border border-gold/15">ألحان: <strong class="text-ivory">${song.composer}</strong></span>` : ''}
+                        ${song.mood ? `<span class="px-3 py-1 rounded-full bg-obsidian border border-gold/25 text-gold">المود: ${song.mood}</span>` : ''}
+                        <button type="button" onclick="openEditVideoModal()" class="px-3.5 py-1 rounded-full bg-gold/10 text-gold border border-gold/40 hover:bg-gold hover:text-obsidian transition font-semibold">
+                            ${videoConfig ? 'تعديل الفيديو' : '+ إرفاق فيديو (يوتيوب / MP4)'}
+                        </button>
+                    </div>
+                </div>
+
+                ${videoPlayerHtml}
+
+                <div class="hidden md:grid grid-cols-2 gap-8 px-10 py-3 bg-obsidian/55 border-b border-gold/10 text-xs text-muted">
+                    <div>النص الأصلي (العربية)</div>
+                    <div class="pr-8 border-r border-gold/15">الترجمة الشعرية (עברית)</div>
+                </div>
+
+                <div class="px-6 sm:px-10 py-4">
+                    ${versesHtml}
+                </div>
+
+                ${song.notes ? `
+                <div class="m-6 sm:m-10 p-6 rounded-xl bg-obsidian/85 border border-gold/25">
+                    <div class="flex items-center gap-2 text-gold-light font-amiri text-xl mb-2">
+                        <span>✦</span>
+                        <span>الهوامش اللغوية والثقافية</span>
+                    </div>
+                    <p class="text-sm sm:text-base text-ivory/85 leading-relaxed">${song.notes}</p>
+                </div>
+                ` : ''}
+            `;
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function backToArtist() {
+            if (currentArtistId) openArtist(currentArtistId);
+            else showMainView();
+        }
+
+        // Video Controls
+        function toggleSongVideoCollapse() {
+            songVideoCollapsed = !songVideoCollapsed;
+            const body = document.getElementById('song-video-body');
+            const label = document.getElementById('toggle-video-label');
+            if (body) body.classList.toggle('hidden', songVideoCollapsed);
+            if (label) label.textContent = songVideoCollapsed ? 'إظهار المشغّل' : 'إخفاء المشغّل';
+        }
+
+        function toggleFormVideoInputs() {
+            const type = document.getElementById('form-video-type').value;
+            document.getElementById('form-youtube-group').classList.toggle('hidden', type !== 'youtube');
+            document.getElementById('form-mp4-group').classList.toggle('hidden', type !== 'mp4');
+        }
+
+        function handleFormMp4FileChange(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            if (pendingFormMp4BlobUrl) URL.revokeObjectURL(pendingFormMp4BlobUrl);
+            pendingFormMp4BlobUrl = URL.createObjectURL(file);
+            pendingFormMp4Name = file.name;
+            document.getElementById('form-mp4-filename').textContent = `الملف المحدد للمعاينة: ${file.name}`;
+        }
+
+        function toggleEditVideoInputs() {
+            const type = document.getElementById('edit-video-type').value;
+            document.getElementById('edit-youtube-group').classList.toggle('hidden', type !== 'youtube');
+            document.getElementById('edit-mp4-group').classList.toggle('hidden', type !== 'mp4');
+        }
+
+        function handleEditMp4FileChange(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            if (pendingEditMp4BlobUrl) URL.revokeObjectURL(pendingEditMp4BlobUrl);
+            pendingEditMp4BlobUrl = URL.createObjectURL(file);
+            pendingEditMp4Name = file.name;
+            document.getElementById('edit-mp4-filename').textContent = `الملف المحدد للمعاينة: ${file.name}`;
+        }
+
+        // Add Song Modal
+        function openAddSongModal(preselectArtistId = null) {
+            const select = document.getElementById('form-artist');
+            select.innerHTML = artistsData.map(a => `<option value="${a.id}">${a.nameAr} (${a.nameHe})</option>`).join('');
+            if (preselectArtistId) select.value = preselectArtistId;
+            pendingFormMp4BlobUrl = null;
+            pendingFormMp4Name = '';
+            document.getElementById('form-video-type').value = 'none';
+            document.getElementById('form-mp4-filename').textContent = '';
+            toggleFormVideoInputs();
+            document.getElementById('add-song-modal').classList.remove('hidden');
+        }
+
+        function closeAddSongModal() {
+            document.getElementById('add-song-modal').classList.add('hidden');
+            document.getElementById('add-song-form').reset();
+            pendingFormMp4BlobUrl = null;
+            pendingFormMp4Name = '';
+            document.getElementById('form-mp4-filename').textContent = '';
+            toggleFormVideoInputs();
+        }
+
+        // Edit Video Modal
+        function openEditVideoModal() {
+            const artist = artistsData.find(a => a.id === currentArtistId);
+            const song = artist?.songs.find(s => s.id === currentSongId);
+            if (!artist || !song) return;
+
+            pendingEditMp4BlobUrl = null;
+            pendingEditMp4Name = song.mp4FileName || '';
+
+            document.getElementById('edit-video-song-label').textContent = `${artist.nameAr} — ${song.titleAr}`;
+            document.getElementById('edit-video-type').value = song.videoType || 'none';
+            document.getElementById('edit-video-cue').value = song.videoCue || '';
+            document.getElementById('edit-youtube-url').value = song.youtubeUrl || '';
+            document.getElementById('edit-mp4-url').value = song.mp4Url || '';
+            document.getElementById('edit-mp4-file').value = '';
+            document.getElementById('edit-mp4-filename').textContent = song.mp4FileName
+                ? `الملف الحالي: ${song.mp4FileName}`
+                : (song.mp4BlobUrl ? 'ملف MP4 محلي نشط في هذه الجلسة' : '');
+
+            toggleEditVideoInputs();
+            document.getElementById('edit-video-modal').classList.remove('hidden');
+        }
+
+        function closeEditVideoModal() {
+            document.getElementById('edit-video-modal').classList.add('hidden');
+            document.getElementById('edit-video-form').reset();
+        }
+
+        function clearCurrentSongVideo() {
+            const artist = artistsData.find(a => a.id === currentArtistId);
+            const song = artist?.songs.find(s => s.id === currentSongId);
+            if (!artist || !song) return;
+
+            song.videoType = 'none';
+            song.youtubeUrl = '';
+            song.mp4Url = '';
+            song.mp4BlobUrl = '';
+            song.mp4FileName = '';
+            song.videoCue = '';
+            songVideoCollapsed = false;
+            saveData(true);
+            closeEditVideoModal();
+            openSong(artist.id, song.id);
+        }
+
+        // Form Submissions
+        document.getElementById('add-song-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const artistId = document.getElementById('form-artist').value;
+            const titleAr = document.getElementById('form-title-ar').value.trim();
+            const titleHe = document.getElementById('form-title-he').value.trim();
+            const year = document.getElementById('form-year').value.trim();
+            const mood = document.getElementById('form-mood').value.trim();
+            const lyricist = document.getElementById('form-lyricist').value.trim();
+            const composer = document.getElementById('form-composer').value.trim();
+            const notes = document.getElementById('form-notes').value.trim();
+
+            const videoType = document.getElementById('form-video-type').value;
+            const videoCue = document.getElementById('form-video-cue').value.trim();
+            const youtubeUrl = document.getElementById('form-youtube-url').value.trim();
+            const mp4Url = document.getElementById('form-mp4-url').value.trim();
+
+            const arLines = document.getElementById('form-lyrics-ar').value.split('\n').map(l => l.trim()).filter(Boolean);
+            const heLines = document.getElementById('form-lyrics-he').value.split('\n').map(l => l.trim()).filter(Boolean);
+            const maxLen = Math.max(arLines.length, heLines.length);
+            const verses = [];
+            for (let i = 0; i < maxLen; i++) {
+                verses.push({ ar: arLines[i] || '', he: heLines[i] || '' });
+            }
+
+            const artist = artistsData.find(a => a.id === artistId);
+            if (!artist) return;
+
+            const newSong = {
+                id: 'custom-' + Date.now(),
+                titleAr,
+                titleHe,
+                year,
+                mood,
+                lyricist,
+                composer,
+                verses,
+                notes,
+                videoType,
+                videoCue,
+                youtubeUrl: videoType === 'youtube' ? youtubeUrl : '',
+                mp4Url: videoType === 'mp4' ? mp4Url : '',
+                mp4BlobUrl: videoType === 'mp4' ? (pendingFormMp4BlobUrl || '') : '',
+                mp4FileName: videoType === 'mp4' ? pendingFormMp4Name : ''
+            };
+
+            artist.songs.unshift(newSong);
+            saveData(true);
+            closeAddSongModal();
+            openSong(artistId, newSong.id);
+        });
+
+        document.getElementById('edit-video-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const artist = artistsData.find(a => a.id === currentArtistId);
+            const song = artist?.songs.find(s => s.id === currentSongId);
+            if (!artist || !song) return;
+
+            const videoType = document.getElementById('edit-video-type').value;
+            const videoCue = document.getElementById('edit-video-cue').value.trim();
+            const youtubeUrl = document.getElementById('edit-youtube-url').value.trim();
+            const mp4Url = document.getElementById('edit-mp4-url').value.trim();
+
+            song.videoType = videoType;
+            song.videoCue = videoCue;
+
+            if (videoType === 'youtube') {
+                song.youtubeUrl = youtubeUrl;
+                song.mp4Url = '';
+                song.mp4BlobUrl = '';
+                song.mp4FileName = '';
+            } else if (videoType === 'mp4') {
+                song.youtubeUrl = '';
+                song.mp4Url = mp4Url;
+                if (pendingEditMp4BlobUrl) {
+                    song.mp4BlobUrl = pendingEditMp4BlobUrl;
+                    song.mp4FileName = pendingEditMp4Name;
+                }
+            } else {
+                song.youtubeUrl = '';
+                song.mp4Url = '';
+                song.mp4BlobUrl = '';
+                song.mp4FileName = '';
+            }
+
+            songVideoCollapsed = false;
+            saveData(true);
+            closeEditVideoModal();
+            openSong(artist.id, song.id);
+        });
+
+        // Boot
+        initData();
+        renderArtistsGrid();
+    </script>
+</body>
+</html>
+```
